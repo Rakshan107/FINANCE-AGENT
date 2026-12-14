@@ -1,0 +1,29 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local runtime state, caches, and generated outputs
+trader/state/
+india/state/
+trader/universe.txt
+india/universe.txt
+trader/watchlist.json
+india/watchlist.json
+trader/prices.json
+india/prices.json
+trader/entry.json
+india/entry.json
+trader/plan.json
+india/plan.json
+trader/orders.json
+india/orders.json
+trader/alerts.json
+india/alerts.json
+trader/portfolio.json
+india/portfolio.json
+trader/metrics.json
+trader/*.html
+india/*.html
+
+# Personal US config (contains sec_user_agent name/email)
+trader/config.json

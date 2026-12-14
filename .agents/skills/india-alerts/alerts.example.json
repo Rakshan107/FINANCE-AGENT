@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "id": "nse-opening-bell",
+      "type": "opening_bell"
+    },
+    {
+      "id": "flat-by-square-off",
+      "type": "time",
+      "at": "15:15",
+      "label": "flat before MIS square-off"
+    },
+    {
+      "id": "nifty-pct-move",
+      "symbol": "^NSEI",
+      "type": "pct_move",
+      "pct": 1.5
+    }
+  ]
+}

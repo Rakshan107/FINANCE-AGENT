@@ -1,0 +1,25 @@
+{
+  "source": "Example Nifty large-cap equal-weight split",
+  "weights": [
+    {
+      "ticker": "RELIANCE.NS",
+      "name": "Reliance Industries",
+      "weight": 25.0
+    },
+    {
+      "ticker": "TCS.NS",
+      "name": "Tata Consultancy Services",
+      "weight": 25.0
+    },
+    {
+      "ticker": "HDFCBANK.NS",
+      "name": "HDFC Bank",
+      "weight": 25.0
+    },
+    {
+      "ticker": "INFY.NS",
+      "name": "Infosys",
+      "weight": 25.0
+    }
+  ]
+}
